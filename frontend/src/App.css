@@ -1,0 +1,629 @@
+.login-container {
+  display: flex;
+  height: 100vh;
+  background-color: #ffffff;
+}
+
+.login-left {
+  flex: 1;
+  background-color: #eaf4f8;/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Topbar */
+.topbar {
+  text-align: center;
+  font-size: 14px;
+  background-color: black;
+  color: white;
+  padding: 10px 0;
+  font-family: "Georgia", serif;
+}
+
+.underline {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: white;
+  color: black;
+  font-family: "Georgia", serif;
+  border-bottom: 1px solid #eaeaea;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.leftNavbar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.leftNavbar h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.leftNavbarUl,
+.rightNavbarUl {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+
+.leftNavbarUl li,
+.rightNavbarUl li {
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  font-size: large;
+}
+
+.leftNavbarUl li:hover,
+.rightNavbarUl li:hover {
+  color: #888;
+}
+
+/* Right navbar icons */
+.rightNavbarUl li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Home Main Image */
+.homeMainImage {
+  width: 100%;
+  height: auto;
+  position: relative;
+  margin-top: 0; /* Not needed anymore with sticky navbar */
+}
+
+.homeMainImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.homeImageContent {
+  position: absolute;
+  top: 680px;
+  color: white;
+  padding-left: 50px;
+}
+.shopTheCollection {
+  text-decoration: underline;
+}
+
+/* //home */
+/* home */
+.homePageVariety {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+  background-color: #f9f9f9;
+}
+
+.homePageVariety div {
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.homePageVariety div:hover {
+  transform: scale(1.05);
+}
+
+.homePageVariety img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.homePageVariety p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-family: "Georgia", serif;
+  font-size: 16px;
+  color: #333;
+}
+.homeKinnAfterVariety {
+  position: relative;
+  width: 100%;
+  height: 680px;
+  overflow: hidden;
+}
+
+.homeKinnAfterVariety img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.homeKinnAfterVarietyContentMain {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4); /* optional overlay */
+  text-align: center;
+  padding: 20px;
+}
+
+.homeKinnAfterVarietyContent div {
+  font-size: 24px;
+  font-family: "Georgia", serif;
+  margin: 10px 0;
+}
+
+.homeKinnAfterVarietyContentBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.homeKinnAfterVarietyContentBtn:hover {
+  background-color: #ddd;
+}
+/* tenniscollection home page */
+.tennisCollection {
+  background-color: #f9f6f1;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #1a1a1a;
+}
+
+.tennisCollectionPhase1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  text-align: left;
+  padding-left: 10%;
+}
+
+.tennisCollectionPhase1::after {
+  content: " ";
+  display: block;
+  margin-top: 8px;
+  width: max-content;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-decoration: underline;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  color: black;
+}
+
+.tennisCollectionPhase1::after {
+  content: "SHOP THE COLLECTION";
+}
+
+.tennisCollectionPhase2 {
+  font-size: 1.8rem;
+  max-width: 1000px;
+  margin: 60px auto 0;
+  line-height: 1.6;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.tennisCollectionPhase2 em {
+  font-style: italic;
+}
+
+.tennisCollectionPhase2 strong {
+  font-weight: 600;
+}
+/* //EternalCommitment */
+.EternalCommitmentVideo{
+      width: -webkit-fill-available;
+
+}
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .leftNavbarUl,
+  .rightNavbarUl {
+    display: none; /* You can later add a mobile menu */
+  }
+
+  .leftNavbar {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 40px;
+}
+
+.login-image {
+  max-width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+.login-right {
+  flex: 1;
+  padding: 60px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.login-title {
+  font-size: 28px;
+  font-weight: 600;
+  margin-bottom: 8px;
+  color: #111;
+}
+
+.login-subtitle {
+  font-size: 14px;
+  color: #555;
+  margin-bottom: 30px;
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+}
+
+.login-input {
+  padding: 12px;
+  margin-bottom: 20px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.login-actions {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.login-button {
+  background-color: #db4444;
+  color: white;
+  padding: 10px 24px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: 500;
+}
+
+.login-button:hover {
+  background-color: #b83737;
+}
+
+.forgot-password {
+  font-size: 14px;
+  color: #db4444;
+  text-decoration: none;
+}
+
+.forgot-password:hover {
+  text-decoration: underline;
+}
+
+/* Responsive for small screens */
+@media (max-width: 768px) {
+  .login-container {
+    flex-direction: column;
+  }
+
+  .login-left {
+    height: 250px;
+    padding: 20px;
+  }
+
+  .login-right {
+    padding: 30px;
+  }
+}
+
+.signup-link {
+  margin-top: 25px;
+  text-align: center;
+  font-size: 14px;
+  color: #444;
+}
+
+.signup-link a {
+  color: #db4444;
+  text-decoration: none;
+  font-weight: 500;
+}
+
+.signup-link a:hover {
+  text-decoration: underline;
+}
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Topbar */
+.topbar {
+  text-align: center;
+  font-size: 14px;
+  background-color: black;
+  color: white;
+  padding: 10px 0;
+  font-family: "Georgia", serif;
+}
+
+.underline {
+  text-decoration: underline;
+  cursor: pointer;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  width: 100%;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  background-color: white;
+  color: black;
+  font-family: "Georgia", serif;
+  border-bottom: 1px solid #eaeaea;
+  padding-left: 50px;
+  padding-right: 50px;
+}
+
+.leftNavbar {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+.leftNavbar h2 {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+.leftNavbarUl,
+.rightNavbarUl {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  align-items: center;
+}
+
+.leftNavbarUl li,
+.rightNavbarUl li {
+  cursor: pointer;
+  font-size: 14px;
+  transition: color 0.3s ease;
+  font-size: large;
+}
+
+.leftNavbarUl li:hover,
+.rightNavbarUl li:hover {
+  color: #888;
+}
+
+/* Right navbar icons */
+.rightNavbarUl li {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+/* Home Main Image */
+.homeMainImage {
+  width: 100%;
+  height: auto;
+  position: relative;
+  margin-top: 0; /* Not needed anymore with sticky navbar */
+}
+
+.homeMainImage img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+.homeImageContent {
+  position: absolute;
+  top: 680px;
+  color: white;
+  padding-left: 50px;
+}
+.shopTheCollection {
+  text-decoration: underline;
+}
+
+/* //home */
+/* home */
+.homePageVariety {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  padding: 40px;
+  flex-wrap: wrap;
+  background-color: #f9f9f9;
+}
+
+.homePageVariety div {
+  text-align: center;
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.homePageVariety div:hover {
+  transform: scale(1.05);
+}
+
+.homePageVariety img {
+  width: 200px;
+  height: 200px;
+  object-fit: cover;
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+.homePageVariety p {
+  margin-top: 10px;
+  font-weight: bold;
+  font-family: "Georgia", serif;
+  font-size: 16px;
+  color: #333;
+}
+.homeKinnAfterVariety {
+  position: relative;
+  width: 100%;
+  height: 680px;
+  overflow: hidden;
+}
+
+.homeKinnAfterVariety img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.homeKinnAfterVarietyContentMain {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background: rgba(0, 0, 0, 0.4); /* optional overlay */
+  text-align: center;
+  padding: 20px;
+}
+
+.homeKinnAfterVarietyContent div {
+  font-size: 24px;
+  font-family: "Georgia", serif;
+  margin: 10px 0;
+}
+
+.homeKinnAfterVarietyContentBtn {
+  margin-top: 20px;
+  padding: 10px 20px;
+  background-color: white;
+  color: black;
+  font-weight: bold;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.homeKinnAfterVarietyContentBtn:hover {
+  background-color: #ddd;
+}
+/* tenniscollection home page */
+.tennisCollection {
+  background-color: #f9f6f1;
+  padding: 80px 20px;
+  text-align: center;
+  font-family: 'Georgia', serif;
+  color: #1a1a1a;
+}
+
+.tennisCollectionPhase1 {
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-bottom: 20px;
+  text-align: left;
+  padding-left: 10%;
+}
+
+.tennisCollectionPhase1::after {
+  content: " ";
+  display: block;
+  margin-top: 8px;
+  width: max-content;
+  text-transform: uppercase;
+  font-size: 0.85rem;
+  letter-spacing: 0.05em;
+  text-decoration: underline;
+  font-family: 'Arial', sans-serif;
+  font-weight: bold;
+  color: black;
+}
+
+.tennisCollectionPhase1::after {
+  content: "SHOP THE COLLECTION";
+}
+
+.tennisCollectionPhase2 {
+  font-size: 1.8rem;
+  max-width: 1000px;
+  margin: 60px auto 0;
+  line-height: 1.6;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.tennisCollectionPhase2 em {
+  font-style: italic;
+}
+
+.tennisCollectionPhase2 strong {
+  font-weight: 600;
+}
+/* //EternalCommitment */
+.EternalCommitmentVideo{
+      width: -webkit-fill-available;
+
+}
+/* Responsive navbar */
+@media (max-width: 768px) {
+  .leftNavbarUl,
+  .rightNavbarUl {
+    display: none; /* You can later add a mobile menu */
+  }
+
+  .leftNavbar {
+    justify-content: space-between;
+    width: 100%;
+  }
+}
